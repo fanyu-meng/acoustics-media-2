@@ -59,6 +59,18 @@
     "gitBlob": "686c3e72d1a7089684b72bb66ff8087db28da8cf",
     "sha256": "f8745599ef88759de1c47e3e4a937f9a7d06d85073a7165e8d6053c1091a8771"
    }
+  },
+  "zhihu-1893542230658109853": {
+   "xiaohongshu.mp4": {
+    "bytes": 7921074,
+    "gitBlob": "468ae00d86d142b12c22da33be5655a2c517ff51",
+    "sha256": "ce7e8ef8853ea93850a6234b1aa5ed642746ce57680e7deb773397218ba4fedf"
+   },
+   "xiaohongshu.webp": {
+    "bytes": 68982,
+    "gitBlob": "e36ba4cf7981c414b1230acab2a818f9ea6ddb4d",
+    "sha256": "f64c5f54559119501b78f746b2f5e88147f0c2b549a5587551bcfac9f9172d9f"
+   }
   }
  }
 }
